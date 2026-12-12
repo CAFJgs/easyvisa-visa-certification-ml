@@ -1,0 +1,179 @@
+{
+  "leakage_checks": {
+    "test_rows_identical_to_train": 0
+  },
+  "models": {
+    "logistic_with_origin": {
+      "f1": 0.8174,
+      "accuracy": 0.7372,
+      "precision": 0.7625,
+      "recall_certified": 0.8809,
+      "recall_denied": 0.4482,
+      "auc": 0.7642
+    },
+    "logistic_origin_blind": {
+      "f1": 0.8133,
+      "accuracy": 0.7322,
+      "precision": 0.761,
+      "recall_certified": 0.8733,
+      "recall_denied": 0.4486,
+      "auc": 0.7545
+    }
+  },
+  "fairness": {
+    "logistic_with_origin": {
+      "Africa": {
+        "n": 154.0,
+        "actual_rate": 0.708,
+        "predicted_rate": 0.805,
+        "false_positive_rate": 0.556,
+        "recall_denied": 0.444,
+        "recall_certified": 0.908,
+        "accuracy": 0.773
+      },
+      "Asia": {
+        "n": 5061.0,
+        "actual_rate": 0.651,
+        "predicted_rate": 0.759,
+        "false_positive_rate": 0.541,
+        "recall_denied": 0.459,
+        "recall_certified": 0.875,
+        "accuracy": 0.73
+      },
+      "Europe": {
+        "n": 1104.0,
+        "actual_rate": 0.792,
+        "predicted_rate": 0.918,
+        "false_positive_rate": 0.717,
+        "recall_denied": 0.283,
+        "recall_certified": 0.97,
+        "accuracy": 0.827
+      },
+      "North America": {
+        "n": 1021.0,
+        "actual_rate": 0.634,
+        "predicted_rate": 0.704,
+        "false_positive_rate": 0.537,
+        "recall_denied": 0.463,
+        "recall_certified": 0.801,
+        "accuracy": 0.677
+      },
+      "Oceania": {
+        "n": 67.0,
+        "actual_rate": 0.627,
+        "predicted_rate": 0.746,
+        "false_positive_rate": 0.52,
+        "recall_denied": 0.48,
+        "recall_certified": 0.881,
+        "accuracy": 0.731
+      },
+      "South America": {
+        "n": 237.0,
+        "actual_rate": 0.582,
+        "predicted_rate": 0.646,
+        "false_positive_rate": 0.424,
+        "recall_denied": 0.576,
+        "recall_certified": 0.804,
+        "accuracy": 0.709
+      }
+    },
+    "logistic_origin_blind": {
+      "Africa": {
+        "n": 154.0,
+        "actual_rate": 0.708,
+        "predicted_rate": 0.76,
+        "false_positive_rate": 0.467,
+        "recall_denied": 0.533,
+        "recall_certified": 0.881,
+        "accuracy": 0.779
+      },
+      "Asia": {
+        "n": 5061.0,
+        "actual_rate": 0.651,
+        "predicted_rate": 0.771,
+        "false_positive_rate": 0.559,
+        "recall_denied": 0.441,
+        "recall_certified": 0.885,
+        "accuracy": 0.73
+      },
+      "Europe": {
+        "n": 1104.0,
+        "actual_rate": 0.792,
+        "predicted_rate": 0.79,
+        "false_positive_rate": 0.452,
+        "recall_denied": 0.548,
+        "recall_certified": 0.879,
+        "accuracy": 0.81
+      },
+      "North America": {
+        "n": 1021.0,
+        "actual_rate": 0.634,
+        "predicted_rate": 0.732,
+        "false_positive_rate": 0.588,
+        "recall_denied": 0.412,
+        "recall_certified": 0.815,
+        "accuracy": 0.667
+      },
+      "Oceania": {
+        "n": 67.0,
+        "actual_rate": 0.627,
+        "predicted_rate": 0.731,
+        "false_positive_rate": 0.48,
+        "recall_denied": 0.52,
+        "recall_certified": 0.881,
+        "accuracy": 0.746
+      },
+      "South America": {
+        "n": 237.0,
+        "actual_rate": 0.582,
+        "predicted_rate": 0.713,
+        "false_positive_rate": 0.556,
+        "recall_denied": 0.444,
+        "recall_certified": 0.826,
+        "accuracy": 0.667
+      }
+    }
+  },
+  "threshold_selection_on_train_oof": [
+    {
+      "threshold": 0.5,
+      "f1": 0.8147,
+      "accuracy": 0.7347,
+      "precision": 0.7636,
+      "recall_certified": 0.8731,
+      "recall_denied": 0.4564
+    },
+    {
+      "threshold": 0.55,
+      "f1": 0.8099,
+      "accuracy": 0.735,
+      "precision": 0.7774,
+      "recall_certified": 0.8453,
+      "recall_denied": 0.5133
+    },
+    {
+      "threshold": 0.6,
+      "f1": 0.8044,
+      "accuracy": 0.7328,
+      "precision": 0.7871,
+      "recall_certified": 0.8225,
+      "recall_denied": 0.5524
+    },
+    {
+      "threshold": 0.65,
+      "f1": 0.7807,
+      "accuracy": 0.7125,
+      "precision": 0.7956,
+      "recall_certified": 0.7664,
+      "recall_denied": 0.6041
+    },
+    {
+      "threshold": 0.7,
+      "f1": 0.7154,
+      "accuracy": 0.6669,
+      "precision": 0.8329,
+      "recall_certified": 0.627,
+      "recall_denied": 0.7469
+    }
+  ]
+}

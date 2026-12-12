@@ -1,0 +1,16 @@
+# Data is not redistributed (see data/README.md)
+data/*.csv
+data/*.xlsx
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+~$*
