@@ -5,7 +5,7 @@
 Logistic Regression · Decision Tree · Random Forest · scikit-learn pipelines · fairness by group · threshold tuning · data-leakage checks
 
 > Academic case study, rebuilt as a portfolio project. Not affiliated with any government agency and not legal advice. See [Disclaimer & attribution](#disclaimer--attribution).
-
+**[Business presentation (PDF, 35 slides)](reports/presentation.pdf)** · [EDA notebook](notebooks/01_eda.ipynb) · [Modeling notebook](notebooks/02_modeling.ipynb)
 ![Education drives approval](reports/figures/02_education_rate.png)
 
 ---
