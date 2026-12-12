@@ -5,7 +5,9 @@
 Logistic Regression · Decision Tree · Random Forest · scikit-learn pipelines · fairness by group · threshold tuning · data-leakage checks
 
 > Academic case study, rebuilt as a portfolio project. Not affiliated with any government agency and not legal advice. See [Disclaimer & attribution](#disclaimer--attribution).
-**[Business presentation (PDF, 35 slides)](reports/presentation.pdf)** · [EDA notebook](notebooks/01_eda.ipynb) · [Modeling notebook](notebooks/02_modeling.ipynb)
+
+**[Business presentation (PDF, 36 slides)](reports/presentation.pdf)** · [EDA notebook](notebooks/01_eda.ipynb) · [Modeling notebook](notebooks/02_modeling.ipynb)
+
 ![Education drives approval](reports/figures/02_education_rate.png)
 
 ---
@@ -155,7 +157,7 @@ easyvisa-visa-certification-ml/
 │   └── 02_modeling.ipynb     # models, fairness, threshold, leakage checks
 ├── src/pipeline.py           # leak-proof scikit-learn pipeline (CLI)
 ├── reports/
-│   ├── presentation.pdf      # business presentation (35 slides)
+│   ├── presentation.pdf      # business presentation (36 slides)
 │   ├── metrics.json          # output of src/pipeline.py
 │   └── figures/              # charts used in this README
 ├── requirements.txt
@@ -165,7 +167,7 @@ easyvisa-visa-certification-ml/
 ## How to run
 
 ```bash
-git clone https://github.com/<your-user>/easyvisa-visa-certification-ml.git
+git clone https://github.com/CAFJgs/easyvisa-visa-certification-ml.git
 cd easyvisa-visa-certification-ml
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -200,7 +202,6 @@ All random processes use `random_state=1`, so results are reproducible.
 
 ## Author
 
-**Jimena Campos** · AI & Data Science program, 2026
-<!-- Add a one-line bio and your LinkedIn URL here -->
+**Jimena Campos** · AI & Data Science program, 2026 · [LinkedIn](https://www.linkedin.com/in/jimena-camposf17/)
 
 Code is released under the MIT License (see [`LICENSE`](LICENSE)). The license covers the code in this repository only, not the dataset or the original course materials.
